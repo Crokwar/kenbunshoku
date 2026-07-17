@@ -1,0 +1,12 @@
+# Archivos de datos
+Semaforo.xlsx
+*.xlsx
+*.xls
+
+# Carpetas del sistema y Python
+__pycache__/
+pycache/
+*.pyc
+.pytest_cache/
+venv/
+.~lock.Semaforo.xlsx#
