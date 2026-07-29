@@ -2,6 +2,8 @@
 Semaforo.xlsx
 *.xlsx
 *.xls
+Data/
+Reports/
 
 # Carpetas del sistema y Python
 __pycache__/
